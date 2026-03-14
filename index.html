@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gray-100">
+    <header id="header" class="bg-white">
+      <img
+        id="header-img"
+        src="https://via.placeholder.com/150"
+        alt="Product Logo"
+      />
+      <nav id="nav-bar">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How it works</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="text-center">
+        <h1 class="text-3xl font-semibold mb-4 text-gray-800">
+          Discover the Future of Productivity
+        </h1>
+        <p class="text-xl text-gray-600 mb-8">
+          Streamline your workflow and achieve your goals faster than ever
+          before.
+        </p>
+        <form
+          id="form"
+          method="post"
+          action="https://www.freecodecamp.com/email-submit"
+        >
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            required
+          />
+          <input type="submit" id="submit" value="Get Started" />
+        </form>
+      </section>
+
+      <section id="features" class="py-16">
+        <div class="feature">
+          <i class="fas fa-rocket"></i>
+          <div class="feature-content">
+            <h3>Fast Performance</h3>
+            <p>
+              Experience lightning-fast speeds and optimized performance,
+              allowing you to work without delays.
+            </p>
+          </div>
+        </div>
+        <div class="feature">
+          <i class="fas fa-chart-line"></i>
+          <div class="feature-content">
+            <h3>Intuitive Interface</h3>
+            <p>
+              Enjoy a clean and user-friendly interface designed to make your
+              experience seamless and efficient.
+            </p>
+          </div>
+        </div>
+        <div class="feature">
+          <i class="fas fa-lock"></i>
+          <div class="feature-content">
+            <h3>Enhanced Security</h3>
+            <p>
+              Your data is protected with advanced security measures, ensuring
+              your privacy and peace of mind.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="text-center py-16">
+        <h2 class="text-3xl font-semibold mb-8 text-gray-800">How it works</h2>
+        <iframe
+          id="video"
+          src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+      </section>
+
+      <section id="pricing" class="text-center py-16">
+        <h2 class="text-3xl font-semibold mb-8 text-gray-800">Pricing</h2>
+        <div class="flex justify-center">
+          <div class="bg-white rounded-lg shadow-md p-8 m-4 max-w-sm w-full">
+            <h3 class="text-2xl font-semibold mb-4 text-gray-800">Basic</h3>
+            <p class="text-xl text-gray-600 mb-4">$9.99/month</p>
+            <p class="text-gray-700 mb-6">All core features, 10 users</p>
+            <button
+              class="bg-e74c3c text-white py-3 px-6 rounded-md hover:bg-c0392b transition-colors w-full"
+            >
+              Select Plan
+            </button>
+          </div>
+          <div class="bg-white rounded-lg shadow-md p-8 m-4 max-w-sm w-full">
+            <h3 class="text-2xl font-semibold mb-4 text-gray-800">Pro</h3>
+            <p class="text-xl text-gray-600 mb-4">$19.99/month</p>
+            <p class="text-gray-700 mb-6">
+              All core features, 50 users, advanced analytics
+            </p>
+            <button
+              class="bg-e74c3c text-white py-3 px-6 rounded-md hover:bg-c0392b transition-colors w-full"
+            >
+              Select Plan
+            </button>
+          </div>
+          <div class="bg-white rounded-lg shadow-md p-8 m-4 max-w-sm w-full">
+            <h3 class="text-2xl font-semibold mb-4 text-gray-800">
+              Enterprise
+            </h3>
+            <p class="text-xl text-gray-600 mb-4">Custom Pricing</p>
+            <p class="text-gray-700 mb-6">
+              Unlimited users, dedicated support, custom features
+            </p>
+            <button
+              class="bg-e74c3c text-white py-3 px-6 rounded-md hover:bg-c0392b transition-colors w-full"
+            >
+              Contact Us
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
